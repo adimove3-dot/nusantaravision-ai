@@ -1,0 +1,6 @@
+{
+  "name": "NusantaraVision AI",
+  "description": "Platform AI Sinematik Multi-Model dengan Dynamic Zoom Canvas, Timeline Editor, Camera Director, Render Queue, dan AI Workflow Automation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
